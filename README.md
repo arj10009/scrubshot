@@ -1,14 +1,15 @@
 # Can you share a patient screenshot without sharing the patient?
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="figures/banner-dark.svg">
+  <img alt="In the made-up example, the screenshot from reception has 6 personal details. The copy you share has 0 of them left, and everything happens on the phone." src="figures/banner-light.svg" width="100%">
+</picture>
+
 **ScrubShot hides the names, dates and numbers first, and it all happens on the phone.**
 
 A 44-second demo, with sound (made-up patient):
 
-
-
 https://github.com/user-attachments/assets/7d5382f9-5759-49f2-8e09-5a0ae63957ec
-
-
 
 *By Arjun Srikanth, GP registrar (family medicine trainee) and mathematician. Built with Claude Code.*
 
@@ -18,18 +19,31 @@ Doctors send each other screenshots all the time, and so do the tools we use. I'
 
 ## How it works
 
-1. **It reads the picture** using the iPhone's own text recognition.
-2. **It finds the personal details:** names, dates, phone numbers, emails, addresses and ID numbers like Medicare, even when they run onto a second line.
-3. **You check it.** Tap a box to show something again, or tap any word to hide it.
-4. **It draws a new picture.** What was under a box isn't in the new image at all, so nobody can recover it.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="figures/steps-dark.svg">
+  <img alt="Three drawings of the app. 1: a booking message with a name, birthday, Medicare number, address and phone number. 2: the same message with six details covered by black boxes. 3: the covered copy sent in a chat." src="figures/steps-light.svg" width="100%">
+</picture>
 
-You can also copy the text, with details swapped for labels like `[name]`.
+It reads the picture with the iPhone's own text recognition, then covers the personal details it finds. You check it before you share it: tap a box to show something again, or tap any word to hide it. You can also copy the text, with details swapped for labels like `[name]`.
 
-## Three choices that matter
+### What it looks for
 
-- **Nothing leaves the phone.** The app doesn't use the internet at all.
-- **The boxes are permanent.** Some tools lay a black box on top, and the text is still there underneath. This redraws the image without it.
-- **The person has the last word.** Automatic detection makes mistakes, so checking is part of the design.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="figures/finds-dark.svg">
+  <img alt="What it looks for: names, dates, phone and ID numbers, and home and email addresses." src="figures/finds-light.svg" width="100%">
+</picture>
+
+## The hidden part is really gone
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="figures/redraw-dark.svg">
+  <img alt="Two ways to hide a name. A black box on top: the text is still there underneath. A new picture, like ScrubShot: the text is gone." src="figures/redraw-light.svg" width="100%">
+</picture>
+
+Some tools lay a black box on top, and the text is still there underneath. ScrubShot draws a new picture without it, so nobody can get it back.
+
+> [!IMPORTANT]
+> Nothing leaves the phone. The app doesn't use the internet at all.
 
 ## How far you can trust it
 
@@ -47,4 +61,4 @@ Open `ScrubShot.xcodeproj` in Xcode, run it, and tap "Try it with a made-up mess
 - [How it finds personal details](ScrubShot/SensitiveFinder.swift)
 - [How it redraws the picture](ScrubShot/Shot.swift)
 
-<sub>SwiftUI, Vision and NaturalLanguage. No third-party packages. The sample patient is made up.</sub>
+<sub>SwiftUI, Vision and NaturalLanguage. No third-party packages. The patient in the demo and pictures is made up.</sub>
