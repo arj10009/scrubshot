@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 262" width="880" height="262" role="img" aria-label="Two ways to hide a name. A black box on top: the text is still there underneath. A new picture, like ScrubShot: the text is gone." font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
+<rect x="0" y="0" width="432" height="262" rx="20" fill="#fdeee5" />
+<text x="28" y="42" font-size="20" font-weight="700" fill="#1f2328" text-anchor="start">A black box on top</text>
+<rect x="28" y="64" width="376" height="92" rx="14" fill="#ffffff" />
+<text x="48" y="118" font-size="22" font-weight="400" fill="#111418" text-anchor="start">Patient:</text>
+<text x="136" y="118" font-size="22" font-weight="600" fill="#111418" text-anchor="start">Jane Citizen</text>
+<g transform="rotate(-9 230 100)"><rect x="190" y="82" width="158" height="36" rx="4" fill="#000000" /></g>
+<text x="28" y="188" font-size="18" font-weight="400" fill="#1f2328" text-anchor="start">Move the box, and there it is.</text>
+<rect x="0" y="206" width="432" height="56" rx="20" fill="#f47230" />
+<rect x="0" y="206" width="432" height="24" rx="0" fill="#f47230" />
+<path d="M34 226L50 242M50 226L34 242" fill="none" stroke="#1b1207" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="64" y="241" font-size="21" font-weight="700" fill="#1b1207" text-anchor="start">The text is still there</text>
+<rect x="448" y="0" width="432" height="262" rx="20" fill="#e6f0fc" />
+<text x="476" y="42" font-size="20" font-weight="700" fill="#1f2328" text-anchor="start">A new picture, like ScrubShot</text>
+<rect x="476" y="64" width="376" height="92" rx="14" fill="#ffffff" />
+<text x="496" y="118" font-size="22" font-weight="400" fill="#111418" text-anchor="start">Patient:</text>
+<rect x="582" y="94" width="158" height="34" rx="4" fill="#000000" />
+<text x="476" y="188" font-size="18" font-weight="400" fill="#1f2328" text-anchor="start">There’s nothing underneath to find.</text>
+<rect x="448" y="206" width="432" height="56" rx="20" fill="#1f72d4" />
+<rect x="448" y="206" width="432" height="24" rx="0" fill="#1f72d4" />
+<path d="M482 234l6.0 6.0l10.4 -12.0" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="512" y="241" font-size="21" font-weight="700" fill="#ffffff" text-anchor="start">The text is gone</text>
+</svg>
