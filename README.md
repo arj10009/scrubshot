@@ -4,7 +4,11 @@
 
 A 44-second demo, with sound (made-up patient):
 
-VIDEO_LINK
+
+
+https://github.com/user-attachments/assets/7d5382f9-5759-49f2-8e09-5a0ae63957ec
+
+
 
 *By Arjun Srikanth, GP registrar (family medicine trainee) and mathematician. Built with Claude Code.*
 
